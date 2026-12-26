@@ -10,13 +10,25 @@
     <td valign="top" width="50%">
       <h4>💼 Work Experience</h4>
       <p><strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
-      <p>I work on an internal agent runtime built on DeepSeek Harness, focusing on containerized deployment and persistent sandbox workspaces.</p>
+      <p>I work on AI assistants for business analysis, from the dashboard where people ask questions to the backend that runs the agent. I focus on task execution and knowledge retrieval.</p>
+      <p><em>“Which categories changed the most last quarter?”</em></p>
+      <p>The category with the fastest growth might be very different from the one that contributed the most to the total increase. My work helps analysts explore questions like this.</p>
+      <p><strong>Asking the question</strong></p>
       <ul>
-        <li><strong>Runtime deployment:</strong> Work on packaging the agent runtime and its dependencies into containers for internal deployment.</li>
-        <li><strong>Storage integration:</strong> Connect sandbox workspaces to existing enterprise file storage to persist user files.</li>
-        <li><strong>Workspace synchronization:</strong> Synchronize user files and restore workspaces across sessions so users can continue with their saved work.</li>
+        <li>Connected dashboard charts to the assistant so analysts can ask follow-up questions about what they’re looking at.</li>
+        <li>Worked on progress updates for longer analyses so users can leave the page and return to the same task.</li>
       </ul>
-      <p><strong>Tech:</strong> <code>Python</code> · <code>FastAPI</code> · <code>Docker</code> · <code>MySQL</code></p>
+      <p><strong>Finding the right comparison</strong></p>
+      <ul>
+        <li>Built knowledge retrieval tools that let agents look up how a metric is defined and read the relevant passage in the original document.</li>
+        <li>Integrated data tools so the assistant can check the figures behind a trend and compare categories over time.</li>
+      </ul>
+      <p><strong>Reusing the answer</strong></p>
+      <ul>
+        <li>Helped turn charts from a conversation into dashboard views that analysts can save and share.</li>
+        <li>For a recurring review, the team can refresh the comparison with new figures without having to repeat the conversation.</li>
+      </ul>
+      <p><strong>Tools I use</strong> · <code>Python</code> · <code>FastAPI</code> · <code>Docker</code> · <code>MySQL</code> · <code>MCP</code></p>
     </td>
     <td valign="top" width="50%">
       <h4>💻 Open Source Experience</h4>
