@@ -21,7 +21,7 @@
 <tr>
 <td width="55%" valign="top">
 <h3>💼 Work Experience</h3>
-<p><img src="https://cdn.simpleicons.org/nio/0078D7" width="24" height="24" align="absmiddle" alt="NIO" /> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
+<p><img src="https://commons.wikimedia.org/wiki/Special:FilePath/NIO%20logo%20emblem.svg" width="24" align="absmiddle" alt="NIO" /> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
 <p>Building an enterprise <strong>Agent Runtime Platform</strong>.</p>
 <ul>
 <li><strong>Agent Runtime:</strong> Sandbox lifecycle, sessions, execution.</li>
@@ -40,8 +40,6 @@
 </table>
 
 ### 💻 Open Source Contributions
-
-Selected merged contributions across agent infrastructure and systems engineering.
 
 | Project | Focus Areas | Merged PRs |
 | :--- | :--- | :--- |
