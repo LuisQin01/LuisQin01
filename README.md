@@ -5,11 +5,11 @@
     <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=0078D7&amp;vCenter=true&amp;width=225&amp;height=24&amp;repeat=false&amp;pause=1000&amp;lines=Hi+there%2C+I'm+LuisQin" align="absmiddle" alt="Hi there, I'm LuisQin" />
   </p>
   <p>
-    <strong>Agent Infra · Sandbox · Distributed Systems</strong>
+    <strong>Agent Infra · Sandbox · Distributed Storage &amp; Computing</strong>
   </p>
   <p>
     <img src="https://www.urongda.com/images/logo-png/1024px/northwestern-polytechnical-university-logo-1024px.png" width="20" height="20" align="absmiddle" alt="NWPU" />
-    NWPU · MS '28 · 📍 Shanghai
+    NWPU · M.S. '28 · 📍 Shanghai
   </p>
   <p>
     <a href="https://x.com/luisqin01">𝕏</a>
@@ -24,28 +24,28 @@
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="absmiddle" alt="NIO" /></picture> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
 <p>Building an enterprise <strong>Agent Runtime Platform</strong>.</p>
 <ul>
-<li><strong>Agent Runtime:</strong> Sandbox lifecycle, sessions, execution.</li>
-<li><strong>MCP Infrastructure:</strong> Tools, knowledge retrieval, permission-aware data access.</li>
-<li><strong>Platform Engineering:</strong> Deployment, integration, testing.</li>
+<li><strong>Agent Runtime:</strong> Sandbox lifecycle, session management, execution.</li>
+<li><strong>MCP Infrastructure:</strong> Tool integration, knowledge retrieval, access control.</li>
+<li><strong>Runtime Engineering:</strong> Service deployment, integration, reliability testing.</li>
 </ul>
 <p><strong>Tech Stack:</strong> <code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>Redis</code> <code>MySQL</code> <code>E2B</code> <code>MCP</code></p>
 </td>
 <td width="45%" valign="top">
 <h3>🔬 Technical Interests</h3>
-<p><strong>Agent Infrastructure</strong><br/>Harness · Runtime · Tool Integration · Orchestration</p>
+<p><strong>Agent Infrastructure</strong><br/>Agent Harness · Runtime · Context Management · Orchestration</p>
 <p><strong>Sandbox &amp; Virtualization</strong><br/>Execution Isolation · MicroVMs · Snapshot &amp; Restore</p>
-<p><strong>Distributed Systems</strong><br/>Distributed Storage · File Systems · Resource Scheduling</p>
+<p><strong>Distributed Storage &amp; Computing</strong><br/>Distributed File Systems · Compute Engines · Resource Scheduling</p>
 </td>
 </tr>
 </table>
 
 ### 💻 Open Source Contributions
 
-| Project | Focus Areas | Merged PRs |
+| Project | Key Contributions | Selected PRs |
 | :--- | :--- | :--- |
-| [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) | Kubernetes lifecycle, Redis fault tolerance, storage persistence | [#3588](https://github.com/opensandbox-group/OpenSandbox/pull/3588) · [#2973](https://github.com/opensandbox-group/OpenSandbox/pull/2973) · [#3602](https://github.com/opensandbox-group/OpenSandbox/pull/3602) · [#3603](https://github.com/opensandbox-group/OpenSandbox/pull/3603) · [#2956](https://github.com/opensandbox-group/OpenSandbox/pull/2956) · [#2974](https://github.com/opensandbox-group/OpenSandbox/pull/2974) |
+| [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) | Kubernetes lifecycle, Redis reliability, storage persistence | [#3588](https://github.com/opensandbox-group/OpenSandbox/pull/3588) · [#2973](https://github.com/opensandbox-group/OpenSandbox/pull/2973) · [#3602](https://github.com/opensandbox-group/OpenSandbox/pull/3602) · [#3603](https://github.com/opensandbox-group/OpenSandbox/pull/3603) · [#2956](https://github.com/opensandbox-group/OpenSandbox/pull/2956) · [#2974](https://github.com/opensandbox-group/OpenSandbox/pull/2974) |
 | [**Fast Sandbox**](https://github.com/opensandbox-group/fast-sandbox) | Firecracker, VirtIO-PCI, OverlayBD, snapshot recovery | [#261](https://github.com/opensandbox-group/fast-sandbox/pull/261) · [#505](https://github.com/opensandbox-group/fast-sandbox/pull/505) · [#314](https://github.com/opensandbox-group/fast-sandbox/pull/314) · [#439](https://github.com/opensandbox-group/fast-sandbox/pull/439) |
-| [**DeerFlow**](https://github.com/bytedance/deer-flow) | Distributed sandbox ownership, agent scheduling, runtime performance | [#8505](https://github.com/bytedance/deer-flow/pull/8505) · [#8620](https://github.com/bytedance/deer-flow/pull/8620) · [#9207](https://github.com/bytedance/deer-flow/pull/9207) · [#8493](https://github.com/bytedance/deer-flow/pull/8493) |
+| [**DeerFlow**](https://github.com/bytedance/deer-flow) | Distributed sandbox ownership, agent scheduling, runtime optimization | [#8505](https://github.com/bytedance/deer-flow/pull/8505) · [#8620](https://github.com/bytedance/deer-flow/pull/8620) · [#9207](https://github.com/bytedance/deer-flow/pull/9207) · [#8493](https://github.com/bytedance/deer-flow/pull/8493) |
 | [**Orca**](https://github.com/stablyai/orca) | Multi-agent orchestration, task lifecycle, context recovery | [#84535](https://github.com/stablyai/orca/pull/84535) · [#65066](https://github.com/stablyai/orca/pull/65066) · [#64148](https://github.com/stablyai/orca/pull/64148) |
 
 [View all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ALuisQin01)
