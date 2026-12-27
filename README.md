@@ -32,7 +32,7 @@
 </td>
 <td width="45%" valign="top">
 <h3>🔬 Technical Interests</h3>
-<p><strong>Agent Infrastructure</strong><br/>Agent Harness · Runtime · Context Management · Orchestration</p>
+<p><strong>Agent Infrastructure</strong><br/>	Harness · Runtime · MCP · Orchestration</p>
 <p><strong>Sandbox &amp; Virtualization</strong><br/>Execution Isolation · MicroVMs · Snapshot &amp; Restore</p>
 <p><strong>Distributed Storage &amp; Computing</strong><br/>Distributed File Systems · Compute Engines · Resource Scheduling</p>
 </td>
