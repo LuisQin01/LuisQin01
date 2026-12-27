@@ -8,12 +8,11 @@
     <strong>Agent Infra · Sandbox · Distributed Systems</strong>
   </p>
   <p>
-    <img src="./assets/nwpu-logo.png" width="20" height="20" align="absmiddle" alt="NWPU" />
-    Master's Student @ NWPU · Class of 2028
+    <img src="https://www.urongda.com/images/logo-png/1024px/northwestern-polytechnical-university-logo-1024px.png" width="20" height="20" align="absmiddle" alt="NWPU" />
+    NWPU · MS '28 · 📍 Shanghai
   </p>
   <p>
-    <code>📍 Shanghai</code>
-    · <a href="https://x.com/luisqin01">𝕏</a>
+    <a href="https://x.com/luisqin01">𝕏</a>
     · <a href="mailto:luisqin@foxmail.com">📬 Email</a>
   </p>
 </div>
@@ -44,11 +43,7 @@ Selected merged contributions across agent infrastructure and systems engineerin
 
 Other contributions: [Open Code Review](https://github.com/alibaba/open-code-review) · [Inspect](https://github.com/meridianlabs-ai/ts-mono)
 
-<div align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ALuisQin01">
-    View all merged contributions →
-  </a>
-</div>
+[View all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ALuisQin01)
 
 ### 🔬 Technical Interests
 
