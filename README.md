@@ -20,9 +20,9 @@
 <table width="100%">
 <tr>
 <td width="55%" valign="top">
-<!-- <h3>💼 Work Experience</h3> -->
-<!-- <p><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture></sup> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p> -->
-<h3><p><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture></sup> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p></h3>
+<h3>💼 Work Experience</h3>
+<p><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture></sup> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
+<!-- <h3><p><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture></sup> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p></h3> -->
 <p>Building an enterprise <strong>Agent Runtime Platform</strong>.</p>
 <ul>
 <li><strong>Agent Runtime:</strong> Sandbox lifecycle, session management, execution.</li>
