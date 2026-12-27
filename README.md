@@ -1,14 +1,14 @@
 
 <div align="center">
   <p>
-    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="20" height="20" align="absmiddle" alt="Hi" />
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=0078D7&amp;vCenter=true&amp;width=225&amp;height=24&amp;repeat=false&amp;pause=1000&amp;lines=Hi+there%2C+I'm+LuisQin" align="absmiddle" alt="Hi there, I'm LuisQin" />
+    <img src="./assets/wave.gif" width="20" height="20" align="middle" alt="Hi" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=0078D7&amp;vCenter=true&amp;width=225&amp;height=24&amp;repeat=false&amp;pause=1000&amp;lines=Hi+there%2C+I'm+LuisQin" align="middle" alt="Hi there, I'm LuisQin" />
   </p>
   <p>
     <strong>Agent Infra · Sandbox · Distributed Storage &amp; Computing</strong>
   </p>
   <p>
-    <img src="https://www.urongda.com/images/logo-png/1024px/northwestern-polytechnical-university-logo-1024px.png" width="20" height="20" align="absmiddle" alt="NWPU" />
+    <img src="https://www.urongda.com/images/logo-png/1024px/northwestern-polytechnical-university-logo-1024px.png" width="20" height="20" align="middle" alt="NWPU" />
     NWPU · M.S. '28 · 📍 Shanghai
   </p>
   <p>
@@ -21,7 +21,7 @@
 <tr>
 <td width="55%" valign="top">
 <h3>💼 Work Experience</h3>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="absmiddle" alt="NIO" /></picture> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
 <p>Building an enterprise <strong>Agent Runtime Platform</strong>.</p>
 <ul>
 <li><strong>Agent Runtime:</strong> Sandbox lifecycle, session management, execution.</li>
