@@ -8,7 +8,7 @@
     <strong>Agent Infra · Sandbox · Big Data</strong>
   </p>
   <p>
-    <img src="https://www.urongda.com/images/logo-png/1024px/northwestern-polytechnical-university-logo-1024px.png" width="20" height="20" align="middle" alt="NWPU" />
+    <sup><img src="https://www.urongda.com/images/logo-png/1024px/northwestern-polytechnical-university-logo-1024px.png" width="20" height="20" align="middle" alt="NWPU" /></sup>
     NWPU · M.S. '28 · 📍 Shanghai
   </p>
   <p>
@@ -21,7 +21,7 @@
 <tr>
 <td width="55%" valign="top">
 <h3>💼 Work Experience</h3>
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
+<p><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture></sup> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
 <p>Building an enterprise <strong>Agent Runtime Platform</strong>.</p>
 <ul>
 <li><strong>Agent Runtime:</strong> Sandbox lifecycle, session management, execution.</li>
@@ -43,9 +43,9 @@
 
 | Project | Key Contributions | Selected PRs |
 | :--- | :--- | :--- |
-| [<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/opensandbox-dark.svg" /><img src="./assets/opensandbox-light.svg" width="20" height="20" align="middle" alt="" /></picture> **OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) | Kubernetes lifecycle, Redis reliability, storage persistence | [#3588](https://github.com/opensandbox-group/OpenSandbox/pull/3588) · [#2973](https://github.com/opensandbox-group/OpenSandbox/pull/2973) · [#3602](https://github.com/opensandbox-group/OpenSandbox/pull/3602) · [#3603](https://github.com/opensandbox-group/OpenSandbox/pull/3603) · [#2956](https://github.com/opensandbox-group/OpenSandbox/pull/2956) · [#2974](https://github.com/opensandbox-group/OpenSandbox/pull/2974) |
+| [<sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/opensandbox-dark.svg" /><img src="./assets/opensandbox-light.svg" width="20" height="20" align="middle" alt="" /></picture></sup> **OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) | Kubernetes lifecycle, Redis reliability, storage persistence | [#3588](https://github.com/opensandbox-group/OpenSandbox/pull/3588) · [#2973](https://github.com/opensandbox-group/OpenSandbox/pull/2973) · [#3602](https://github.com/opensandbox-group/OpenSandbox/pull/3602) · [#3603](https://github.com/opensandbox-group/OpenSandbox/pull/3603) · [#2956](https://github.com/opensandbox-group/OpenSandbox/pull/2956) · [#2974](https://github.com/opensandbox-group/OpenSandbox/pull/2974) |
 | [**Fast Sandbox**](https://github.com/opensandbox-group/fast-sandbox) | Firecracker, VirtIO-PCI, OverlayBD, snapshot recovery | [#261](https://github.com/opensandbox-group/fast-sandbox/pull/261) · [#505](https://github.com/opensandbox-group/fast-sandbox/pull/505) · [#314](https://github.com/opensandbox-group/fast-sandbox/pull/314) · [#439](https://github.com/opensandbox-group/fast-sandbox/pull/439) |
 | [**DeerFlow**](https://github.com/bytedance/deer-flow) | Distributed sandbox ownership, agent scheduling, runtime optimization | [#8505](https://github.com/bytedance/deer-flow/pull/8505) · [#8620](https://github.com/bytedance/deer-flow/pull/8620) · [#9207](https://github.com/bytedance/deer-flow/pull/9207) · [#8493](https://github.com/bytedance/deer-flow/pull/8493) |
-| [**Orca**](https://github.com/stablyai/orca) | Multi-agent orchestration, task lifecycle, context recovery | [#84535](https://github.com/stablyai/orca/pull/84535) · [#65066](https://github.com/stablyai/orca/pull/65066) · [#64148](https://github.com/stablyai/orca/pull/64148) |
+| [<sup><img src="https://raw.githubusercontent.com/stablyai/orca/HEAD/resources/build/icon.png" width="20" height="20" align="middle" alt="" /></sup> **Orca**](https://github.com/stablyai/orca) | Multi-agent orchestration, task lifecycle, context recovery | [#84535](https://github.com/stablyai/orca/pull/84535) · [#65066](https://github.com/stablyai/orca/pull/65066) · [#64148](https://github.com/stablyai/orca/pull/64148) |
 
 [View all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ALuisQin01)
