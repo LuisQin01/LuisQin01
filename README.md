@@ -1,9 +1,22 @@
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=20&amp;color=0078D7&amp;center=true&amp;pause=100000&amp;lines=Hi%2C%20I%27m%20LuisQin" alt="Hi, I'm LuisQin" />
-  <p><b>AI Infrastructure · Distributed Systems</b></p>
-  <p>🎓 Northwestern Polytechnical University · 📍 Shanghai</p>
-  <p><a href="https://x.com/luisqin01">𝕏 @luisqin01</a> · <a href="mailto:luisqin@foxmail.com">📬 Email</a></p>
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="38" height="38" alt="Hi" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Cascadia+Code&amp;weight=500&amp;size=30&amp;pause=100000&amp;color=F0F6FC&amp;vCenter=true&amp;width=420&amp;height=50&amp;lines=Hi+there%2C+I'm+LuisQin" />
+    <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&amp;weight=500&amp;size=30&amp;pause=100000&amp;color=24292F&amp;vCenter=true&amp;width=420&amp;height=50&amp;lines=Hi+there%2C+I'm+LuisQin" alt="Hi there, I'm LuisQin" />
+  </picture>
+  <p><strong>AI Infrastructure &amp; Distributed Systems</strong></p>
+  <p>Agent Runtime · Sandbox · Storage &amp; Big Data</p>
+  <p>
+    <code>🎓 Northwestern Polytechnical University</code>
+    ·
+    <code>📍 Now based in Shanghai.</code>
+  </p>
+  <p>
+    <a href="https://x.com/luisqin01">𝕏 @luisqin01</a>
+    ·
+    <a href="mailto:luisqin@foxmail.com">📬 Email</a>
+  </p>
 </div>
 
 ### 💼 Work Experience
@@ -38,4 +51,8 @@ Selected merged contributions to infrastructure and systems projects.
 
 Other contributions: [Open Code Review](https://github.com/alibaba/open-code-review) · [Inspect](https://github.com/meridianlabs-ai/ts-mono)
 
-[View all merged pull requests →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ALuisQin01)
+<div align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ALuisQin01">
+    View all merged contributions →
+  </a>
+</div>
