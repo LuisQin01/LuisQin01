@@ -1,32 +1,32 @@
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="38" height="38" alt="Hi" />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Cascadia+Code&amp;weight=500&amp;size=30&amp;pause=100000&amp;color=F0F6FC&amp;vCenter=true&amp;width=420&amp;height=50&amp;lines=Hi+there%2C+I'm+LuisQin" />
-    <img src="https://readme-typing-svg.demolab.com?font=Cascadia+Code&amp;weight=500&amp;size=30&amp;pause=100000&amp;color=24292F&amp;vCenter=true&amp;width=420&amp;height=50&amp;lines=Hi+there%2C+I'm+LuisQin" alt="Hi there, I'm LuisQin" />
-  </picture>
-  <p><strong>AI Infrastructure &amp; Distributed Systems</strong></p>
-  <p>Agent Runtime · Sandbox · Storage &amp; Big Data</p>
   <p>
-    <code>🎓 Northwestern Polytechnical University</code>
-    ·
-    <code>📍 Now based in Shanghai.</code>
+    <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="20" height="20" align="absmiddle" alt="Hi" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=0078D7&amp;vCenter=true&amp;width=225&amp;height=24&amp;pause=100000&amp;lines=Hi+there%2C+I'm+LuisQin" align="absmiddle" alt="Hi there, I'm LuisQin" />
   </p>
   <p>
-    <a href="https://x.com/luisqin01">𝕏 @luisqin01</a>
-    ·
-    <a href="mailto:luisqin@foxmail.com">📬 Email</a>
+    <strong>Agent Infra · Sandbox · Distributed Systems</strong>
+  </p>
+  <p>
+    <img src="./assets/nwpu-logo.png" width="20" height="20" align="absmiddle" alt="NWPU" />
+    Master's Student @ NWPU · Class of 2028
+  </p>
+  <p>
+    <code>📍 Now based in Shanghai.</code>
+    · <a href="https://x.com/luisqin01">𝕏</a>
+    · <a href="mailto:luisqin@foxmail.com">📬 Email</a>
   </p>
 </div>
+
 
 ### 💼 Work Experience
 
 **NIO** · `Agent Infrastructure Intern`
 
-Working on enterprise AI agent platforms and MCP-based plugin systems.
+Working on an enterprise **Agent Runtime Platform** and its MCP-based plugin infrastructure.
 
 - Developing MCP tools and plugins for knowledge, data, and service integration.
-- Contributing to agent execution, knowledge retrieval, and runtime environments.
+- Contributing to agent execution, knowledge retrieval, and runtime management.
 - Supporting deployment, testing, and system integration.
 
 **Tech Stack:** `Python` `FastAPI` `Docker` `MySQL` `MCP`
