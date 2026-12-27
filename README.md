@@ -16,7 +16,7 @@
     <!-- · <a href="mailto:luisqin@foxmail.com">📮 luisqin@foxmail.com</a> -->
     <a href="mailto:luisqin@foxmail.com">📮 luisqin@foxmail.com</a>
     · <a href="https://x.com/luisqin01">𝕏 @luisqin01</a>
-    · <sup><img src="./assets/wechat.svg" width="16" height="16" align="middle" alt="WeChat" /></sup> QGP200305
+    · <a href="./assets/wechat-qr.png"><sup><img src="./assets/wechat.svg" width="16" height="16" align="middle" alt="WeChat" /></sup> QGP200305</a>
   </p>
 </div>
 
