@@ -2,7 +2,7 @@
 <div align="center">
   <p>
     <img src="./assets/wave.gif" width="20" height="20" align="middle" alt="Hi" />
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=0078D7&amp;vCenter=true&amp;width=225&amp;height=24&amp;repeat=false&amp;pause=1000&amp;lines=Hi+there%2C+I'm+LuisQin" align="middle" alt="Hi there, I'm LuisQin" />
+    <img src="./assets/greeting.svg" align="middle" alt="Hi there, I'm LuisQin" />
   </p>
   <p>
     <strong>Agent Infra · Sandbox · Big Data</strong>
