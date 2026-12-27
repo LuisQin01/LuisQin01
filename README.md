@@ -2,7 +2,7 @@
 <div align="center">
   <p>
     <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="20" height="20" align="absmiddle" alt="Hi" />
-    <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=0078D7&amp;vCenter=true&amp;width=225&amp;height=24&amp;pause=100000&amp;lines=Hi+there%2C+I'm+LuisQin" align="absmiddle" alt="Hi there, I'm LuisQin" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&amp;weight=700&amp;size=17&amp;color=0078D7&amp;vCenter=true&amp;width=225&amp;height=24&amp;repeat=false&amp;pause=1000&amp;lines=Hi+there%2C+I'm+LuisQin" align="absmiddle" alt="Hi there, I'm LuisQin" />
   </p>
   <p>
     <strong>Agent Infra · Sandbox · Distributed Systems</strong>
@@ -17,17 +17,27 @@
   </p>
 </div>
 
-### 💼 Work Experience
-
-**NIO** · `Agent Infrastructure Intern`
-
-Building an enterprise **Agent Runtime Platform** for agent execution and secure access to enterprise resources.
-
-- **Agent Runtime:** Sandbox lifecycle, session management, and agent execution.
-- **MCP Infrastructure:** Tool integration, knowledge retrieval, and permission-aware data access.
-- **Platform Engineering:** Runtime deployment, system integration, and end-to-end testing.
-
-**Tech Stack:** `Python` `FastAPI` `Docker` `Redis` `MySQL` `E2B` `MCP`
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
+<h3>💼 Work Experience</h3>
+<p><img src="https://cdn.simpleicons.org/nio/0078D7" width="24" height="24" align="absmiddle" alt="NIO" /> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
+<p>Building an enterprise <strong>Agent Runtime Platform</strong>.</p>
+<ul>
+<li><strong>Agent Runtime:</strong> Sandbox lifecycle, sessions, execution.</li>
+<li><strong>MCP Infrastructure:</strong> Tools, knowledge retrieval, permission-aware data access.</li>
+<li><strong>Platform Engineering:</strong> Deployment, integration, testing.</li>
+</ul>
+<p><strong>Tech Stack:</strong> <code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>Redis</code> <code>MySQL</code> <code>E2B</code> <code>MCP</code></p>
+</td>
+<td width="45%" valign="top">
+<h3>🔬 Technical Interests</h3>
+<p><strong>Agent Infrastructure</strong><br/>Harness · Runtime · Tool Integration · Orchestration</p>
+<p><strong>Sandbox &amp; Virtualization</strong><br/>Execution Isolation · MicroVMs · Snapshot &amp; Restore</p>
+<p><strong>Distributed Systems</strong><br/>Distributed Storage · File Systems · Resource Scheduling</p>
+</td>
+</tr>
+</table>
 
 ### 💻 Open Source Contributions
 
@@ -44,9 +54,3 @@ Selected merged contributions across agent infrastructure and systems engineerin
 Other contributions: [Open Code Review](https://github.com/alibaba/open-code-review) · [Inspect](https://github.com/meridianlabs-ai/ts-mono)
 
 [View all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ALuisQin01)
-
-### 🔬 Technical Interests
-
-- **Agent Infrastructure** — Agent Harness, Runtime, Tool Integration, Orchestration.
-- **Sandbox & Virtualization** — Execution Isolation, MicroVMs, Snapshot & Restore.
-- **Distributed Systems** — Distributed Storage, File Systems, Resource Scheduling.
