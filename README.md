@@ -47,8 +47,5 @@
 | [**Fast Sandbox**](https://github.com/opensandbox-group/fast-sandbox) | Firecracker, VirtIO-PCI, OverlayBD, snapshot recovery | [#261](https://github.com/opensandbox-group/fast-sandbox/pull/261) · [#505](https://github.com/opensandbox-group/fast-sandbox/pull/505) · [#314](https://github.com/opensandbox-group/fast-sandbox/pull/314) · [#439](https://github.com/opensandbox-group/fast-sandbox/pull/439) |
 | [**DeerFlow**](https://github.com/bytedance/deer-flow) | Distributed sandbox ownership, agent scheduling, runtime performance | [#8505](https://github.com/bytedance/deer-flow/pull/8505) · [#8620](https://github.com/bytedance/deer-flow/pull/8620) · [#9207](https://github.com/bytedance/deer-flow/pull/9207) · [#8493](https://github.com/bytedance/deer-flow/pull/8493) |
 | [**Orca**](https://github.com/stablyai/orca) | Multi-agent orchestration, task lifecycle, context recovery | [#84535](https://github.com/stablyai/orca/pull/84535) · [#65066](https://github.com/stablyai/orca/pull/65066) · [#64148](https://github.com/stablyai/orca/pull/64148) |
-| [**LM Eval Harness**](https://github.com/EleutherAI/lm-evaluation-harness) | Evaluation safety and regression testing | [#4693](https://github.com/EleutherAI/lm-evaluation-harness/pull/4693) |
-
-Other contributions: [Open Code Review](https://github.com/alibaba/open-code-review) · [Inspect](https://github.com/meridianlabs-ai/ts-mono)
 
 [View all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ALuisQin01)
