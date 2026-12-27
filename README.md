@@ -21,7 +21,7 @@
 <tr>
 <td width="55%" valign="top">
 <h3>💼 Work Experience</h3>
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/3/30/NIO_logo_emblem.svg" width="24" align="absmiddle" alt="NIO" /> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="24" align="absmiddle" alt="NIO" /></picture> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
 <p>Building an enterprise <strong>Agent Runtime Platform</strong>.</p>
 <ul>
 <li><strong>Agent Runtime:</strong> Sandbox lifecycle, sessions, execution.</li>
