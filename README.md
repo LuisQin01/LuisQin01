@@ -12,42 +12,35 @@
     Master's Student @ NWPU · Class of 2028
   </p>
   <p>
-    <code>📍 Now based in Shanghai.</code>
+    <code>📍 Shanghai</code>
     · <a href="https://x.com/luisqin01">𝕏</a>
     · <a href="mailto:luisqin@foxmail.com">📬 Email</a>
   </p>
 </div>
 
-
 ### 💼 Work Experience
 
 **NIO** · `Agent Infrastructure Intern`
 
-Working on an enterprise **Agent Runtime Platform** and its MCP-based plugin infrastructure.
+Building an enterprise **Agent Runtime Platform** for agent execution and secure access to enterprise resources.
 
-- Developing MCP tools and plugins for knowledge, data, and service integration.
-- Contributing to agent execution, knowledge retrieval, and runtime management.
-- Supporting deployment, testing, and system integration.
+- **Agent Runtime:** Sandbox lifecycle, session management, and agent execution.
+- **MCP Infrastructure:** Tool integration, knowledge retrieval, and permission-aware data access.
+- **Platform Engineering:** Runtime deployment, system integration, and end-to-end testing.
 
-**Tech Stack:** `Python` `FastAPI` `Docker` `MySQL` `MCP`
-
-### 🔬 Technical Interests
-
-- **Agent Infrastructure** — Harness, Runtime, Tool Integration, Orchestration.
-- **Sandbox & Virtualization** — Container Isolation, MicroVMs, Checkpoint & Restore.
-- **Distributed Systems & Data Infrastructure** — Distributed Storage, File Systems, Resource Scheduling, Big Data Systems.
+**Tech Stack:** `Python` `FastAPI` `Docker` `Redis` `MySQL` `E2B` `MCP`
 
 ### 💻 Open Source Contributions
 
-Selected merged contributions to infrastructure and systems projects.
+Selected merged contributions across agent infrastructure and systems engineering.
 
-| Project | Selected Contributions |
-| :--- | :--- |
-| [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) | Kubernetes resource lifecycle and ownership consistency ([#3588](https://github.com/opensandbox-group/OpenSandbox/pull/3588), [#2973](https://github.com/opensandbox-group/OpenSandbox/pull/2973)); Redis fault tolerance ([#3602](https://github.com/opensandbox-group/OpenSandbox/pull/3602), [#3603](https://github.com/opensandbox-group/OpenSandbox/pull/3603)); PVC persistence and disk hotplug testing ([#2956](https://github.com/opensandbox-group/OpenSandbox/pull/2956), [#2974](https://github.com/opensandbox-group/OpenSandbox/pull/2974)). |
-| [**Fast Sandbox**](https://github.com/opensandbox-group/fast-sandbox) | Firecracker, VirtIO-PCI, and OverlayBD integration ([#261](https://github.com/opensandbox-group/fast-sandbox/pull/261), [#505](https://github.com/opensandbox-group/fast-sandbox/pull/505)); snapshot lifecycle and checkpoint recovery ([#314](https://github.com/opensandbox-group/fast-sandbox/pull/314), [#439](https://github.com/opensandbox-group/fast-sandbox/pull/439)). |
-| [**DeerFlow**](https://github.com/bytedance/deer-flow) | Redis Cluster support for distributed sandbox ownership ([#8505](https://github.com/bytedance/deer-flow/pull/8505)); agent scheduling, model usage accounting, and lifecycle benchmarking ([#8620](https://github.com/bytedance/deer-flow/pull/8620), [#9207](https://github.com/bytedance/deer-flow/pull/9207), [#8493](https://github.com/bytedance/deer-flow/pull/8493)). |
-| [**Orca**](https://github.com/stablyai/orca) | Multi-agent orchestration, worker communication, task cancellation, and context recovery ([#84535](https://github.com/stablyai/orca/pull/84535), [#65066](https://github.com/stablyai/orca/pull/65066), [#64148](https://github.com/stablyai/orca/pull/64148)). |
-| [**LM Evaluation Harness**](https://github.com/EleutherAI/lm-evaluation-harness) | Evaluation safety and regression testing ([#4693](https://github.com/EleutherAI/lm-evaluation-harness/pull/4693)). |
+| Project | Focus Areas | Merged PRs |
+| :--- | :--- | :--- |
+| [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox) | Kubernetes lifecycle, Redis fault tolerance, storage persistence | [#3588](https://github.com/opensandbox-group/OpenSandbox/pull/3588) · [#2973](https://github.com/opensandbox-group/OpenSandbox/pull/2973) · [#3602](https://github.com/opensandbox-group/OpenSandbox/pull/3602) · [#3603](https://github.com/opensandbox-group/OpenSandbox/pull/3603) · [#2956](https://github.com/opensandbox-group/OpenSandbox/pull/2956) · [#2974](https://github.com/opensandbox-group/OpenSandbox/pull/2974) |
+| [**Fast Sandbox**](https://github.com/opensandbox-group/fast-sandbox) | Firecracker, VirtIO-PCI, OverlayBD, snapshot recovery | [#261](https://github.com/opensandbox-group/fast-sandbox/pull/261) · [#505](https://github.com/opensandbox-group/fast-sandbox/pull/505) · [#314](https://github.com/opensandbox-group/fast-sandbox/pull/314) · [#439](https://github.com/opensandbox-group/fast-sandbox/pull/439) |
+| [**DeerFlow**](https://github.com/bytedance/deer-flow) | Distributed sandbox ownership, agent scheduling, runtime performance | [#8505](https://github.com/bytedance/deer-flow/pull/8505) · [#8620](https://github.com/bytedance/deer-flow/pull/8620) · [#9207](https://github.com/bytedance/deer-flow/pull/9207) · [#8493](https://github.com/bytedance/deer-flow/pull/8493) |
+| [**Orca**](https://github.com/stablyai/orca) | Multi-agent orchestration, task lifecycle, context recovery | [#84535](https://github.com/stablyai/orca/pull/84535) · [#65066](https://github.com/stablyai/orca/pull/65066) · [#64148](https://github.com/stablyai/orca/pull/64148) |
+| [**LM Eval Harness**](https://github.com/EleutherAI/lm-evaluation-harness) | Evaluation safety and regression testing | [#4693](https://github.com/EleutherAI/lm-evaluation-harness/pull/4693) |
 
 Other contributions: [Open Code Review](https://github.com/alibaba/open-code-review) · [Inspect](https://github.com/meridianlabs-ai/ts-mono)
 
@@ -56,3 +49,9 @@ Other contributions: [Open Code Review](https://github.com/alibaba/open-code-rev
     View all merged contributions →
   </a>
 </div>
+
+### 🔬 Technical Interests
+
+- **Agent Infrastructure** — Agent Harness, Runtime, Tool Integration, Orchestration.
+- **Sandbox & Virtualization** — Execution Isolation, MicroVMs, Snapshot & Restore.
+- **Distributed Systems** — Distributed Storage, File Systems, Resource Scheduling.
