@@ -43,7 +43,7 @@
 </tr>
 </table>
 
-### 💻 Open Source Contributions
+### 💻 Open Source Contributions [![Merged PRs](https://img.shields.io/github/issues-search?query=author%3ALuisQin01%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ALuisQin01&label=Merged%20PRs&color=8957e5&style=flat)](https://github.com/search?q=author%3ALuisQin01%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ALuisQin01&type=pullrequests)
 
 | Project | Key Contributions | Selected PRs |
 | :--- | :--- | :--- |
