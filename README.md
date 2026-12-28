@@ -45,7 +45,7 @@
 
 ### 💻 Open Source Contributions
 
-| Merged Count | Key Contributions | Selected PRs |
+| Project | Key Contributions | Selected PRs |
 | :--- | :--- | :--- |
 | [![OpenSandbox merged PRs](https://img.shields.io/github/issues-search?query=author%3ALuisQin01%20is%3Apr%20is%3Amerged%20is%3Apublic%20repo%3Aopensandbox-group%2FOpenSandbox&label=OpenSandbox&color=8957e5&style=flat)](https://github.com/opensandbox-group/OpenSandbox) | Kubernetes lifecycle, Redis reliability, storage persistence | [#3588](https://github.com/opensandbox-group/OpenSandbox/pull/3588) · [#2973](https://github.com/opensandbox-group/OpenSandbox/pull/2973) · [#3602](https://github.com/opensandbox-group/OpenSandbox/pull/3602) · [#3603](https://github.com/opensandbox-group/OpenSandbox/pull/3603) · [#2956](https://github.com/opensandbox-group/OpenSandbox/pull/2956) · [#2974](https://github.com/opensandbox-group/OpenSandbox/pull/2974) |
 | [![Fast Sandbox merged PRs](https://img.shields.io/github/issues-search?query=author%3ALuisQin01%20is%3Apr%20is%3Amerged%20is%3Apublic%20repo%3Aopensandbox-group%2Ffast-sandbox&label=Fast%20Sandbox&color=8957e5&style=flat)](https://github.com/opensandbox-group/fast-sandbox) | Firecracker, VirtIO-PCI, OverlayBD, snapshot recovery | [#261](https://github.com/opensandbox-group/fast-sandbox/pull/261) · [#505](https://github.com/opensandbox-group/fast-sandbox/pull/505) · [#314](https://github.com/opensandbox-group/fast-sandbox/pull/314) · [#439](https://github.com/opensandbox-group/fast-sandbox/pull/439) |
