@@ -15,7 +15,7 @@
     <!-- <a href="https://x.com/luisqin01">𝕏 @luisqin01</a> -->
     <!-- · <a href="mailto:luisqin@foxmail.com">📮 luisqin@foxmail.com</a> -->
     <a href="mailto:luisqin@foxmail.com">📮 luisqin@foxmail.com</a>
-    · <a href="https://x.com/luisqin01"><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/x-light.svg" /><img src="./assets/x-light.svg" width="14" height="14" align="middle" alt="X" /></picture></sup> @luisqin01</a>
+    · <a href="https://x.com/luisqin01"><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/x-light.svg" /><img src="./assets/x-light.svg" width="12" height="12" align="middle" alt="X" /></picture></sup> @luisqin01</a>
     · <a href="./assets/wechat-qr.png"><sup><img src="./assets/wechat.svg" width="16" height="16" align="middle" alt="WeChat" /></sup> QGP200305</a>
   </p>
 </div>
