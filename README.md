@@ -26,7 +26,7 @@
 <h3>🌱 Internship Experience</h3>
 <p><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture></sup> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p>
 <!-- <h3><p><sup><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nio-light.svg" /><img src="./assets/nio-light.svg" width="20" height="20" align="middle" alt="NIO" /></picture></sup> <strong>NIO</strong> · <code>Agent Infrastructure Intern</code></p></h3> -->
-<p>Building an enterprise <strong>Agent Runtime Platform</strong>.</p>
+<p>Assisting in building an enterprise <strong>Agent Runtime Platform</strong>.</p>
 <ul>
 <li><strong>Agent Runtime:</strong> Sandbox lifecycle, session management, execution.</li>
 <li><strong>MCP Infrastructure:</strong> Tool integration, knowledge retrieval, access control.</li>
