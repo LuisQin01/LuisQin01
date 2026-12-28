@@ -43,7 +43,7 @@
 </tr>
 </table>
 
-### 💻 Open Source Contributions [![Merged PRs](https://img.shields.io/github/issues-search?query=author%3ALuisQin01%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ALuisQin01&label=Merged%20PRs&labelColor=8957e5&color=111111&style=flat)](https://github.com/search?q=author%3ALuisQin01%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ALuisQin01&type=pullrequests)
+### 💻 Open Source Contributions <sup><a href="https://github.com/search?q=author%3ALuisQin01%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ALuisQin01&amp;type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=author%3ALuisQin01%20is%3Apr%20is%3Amerged%20is%3Apublic%20-user%3ALuisQin01&amp;label=Merged%20PRs&amp;labelColor=8957e5&amp;color=111111&amp;style=flat" height="20" align="middle" alt="Merged PRs" /></a></sup>
 
 | Project | Key Contributions | Selected PRs |
 | :--- | :--- | :--- |
