@@ -9,7 +9,7 @@
   </p>
   <p>
     <sup><img src="https://www.urongda.com/images/logo-png/1024px/northwestern-polytechnical-university-logo-1024px.png" width="20" height="20" align="middle" alt="NWPU" /></sup>
-    NWPU · M.S. '28 · <sup><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FLuisQin01&amp;query=%24.location&amp;label=%F0%9F%93%8D&amp;color=555555&amp;style=flat-square" height="18" align="middle" alt="Current city" /></sup>
+    NWPU · M.S. '28<!-- PROFILE_LOCATION:START --> · 📍 Shanghai, China<!-- PROFILE_LOCATION:END -->
   </p>
   <p>
     <!-- <a href="https://x.com/luisqin01">𝕏 @luisqin01</a> -->
